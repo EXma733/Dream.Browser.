@@ -8,7 +8,21 @@ Source files for the Dream Browser desktop app (Windows x64).
 * `menu.html`, `menu.js`, `menu-preload.js`, `start.html`, `index.html`
 * `package.json`, `package-lock.json`
 
-## Local Run
+## Prerequisites
 
-1. Install dependencies: `npm install`
-2. Start the app: `npm start`
+* **Node.js (LTS):** Download and install from [nodejs.org](https://nodejs.org/) (this includes `npm`).
+* *Note:* Electron is listed in `package.json` and installs automatically during setup—no separate download needed.
+
+## Run from Source
+
+Open a terminal inside the `browser/` folder and run:
+
+1. `npm install`
+2. `npm start`
+
+## Build Windows Installer (`.exe`)
+
+To package the desktop installer locally into `dist/`:
+
+1. `npm install`
+2. `npm run dist`
